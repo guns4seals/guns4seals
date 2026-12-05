@@ -2,7 +2,7 @@
 
 <br><br><br>
 
-<p align="center"/>
+<div align="center"/>
 <table>
 <tr>
 <th>
@@ -30,7 +30,7 @@
 </th>
 </tr>
 </table>
-</p>
+</div>
 
 <br><br><br>
 
