@@ -3,7 +3,6 @@
 <br><br><br>
 
 <p align="center"/>
-
 <table>
 <tr>
 <th>
@@ -31,8 +30,6 @@
 </th>
 </tr>
 </table>
-
-
 </p>
 
 <br><br><br>
