@@ -1,6 +1,6 @@
-<img width="1000" src="https://github.com/user-attachments/assets/f7e97d7e-0dff-470d-bc3e-b305a13e916d"/>
+<img width="1000" height="600" src="https://github.com/user-attachments/assets/f7e97d7e-0dff-470d-bc3e-b305a13e916d"/>
 
-<br><br><br>
+<br><br>
 
 <div align="center"/>
 <table>
@@ -33,7 +33,7 @@
 </table>
 </div>
 
-<br><br><br>
+<br><br>
 
-<img width="1000" src="https://github.com/user-attachments/assets/f7e97d7e-0dff-470d-bc3e-b305a13e916d"/>
+<img width="1000" height="600" src="https://github.com/user-attachments/assets/f7e97d7e-0dff-470d-bc3e-b305a13e916d"/>
 
