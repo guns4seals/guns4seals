@@ -16,7 +16,7 @@
     </tr>
     <tr>
       <th>
-        <details><summary> 　　　 <img width="150" src="https://i.postimg.cc/rsn4v91q/0Y-MASCOTS.png"/> 　　　 </summary> test test test <br> test test test <br> <img width=200 src="https://i.postimg.cc/Xq7FHPCp/0B-DIVIDER.png"/> <br> test test test <br> <img width=200 src="https://i.postimg.cc/N0sNTQsw/0-BANNER.png"/>   </details>
+        <details><summary> 　　　 <img width="150" src="https://i.postimg.cc/rsn4v91q/0Y-MASCOTS.png"/> 　　　 </summary> test test test <br> test test test <br> <img width=200 src="https://i.postimg.cc/N0sNTQsw/0-BANNER.png"/> <br> test test test <br>   </details>
       </th>
     </tr>
   </table>
