@@ -4,28 +4,33 @@
 <table>
 <tr>
 <th>
-<img width=300 height=400 align=left src="https://github.com/user-attachments/assets/f7e97d7e-0dff-470d-bc3e-b305a13e916d"/>
+<img width=300 height=500 align=left src="https://github.com/user-attachments/assets/f7e97d7e-0dff-470d-bc3e-b305a13e916d"/>
   
-<img width=300 src="https://i.postimg.cc/Dzzhkn71/a.png"/>
+<img width=300 src="https://i.postimg.cc/5yNv7rCx/0A-DIVIDER.png"/>
   
   <table>
     <tr>
       <th>
-        <details><summary> <h3>1 helloe</h3> 　　 <img width="100" src="https://i.postimg.cc/Jhh8VMR3/b.png"/> </summary> test test test <br> test test test <br> test test test <br>   </details>
+        <details><summary> <img width="200" src="https://i.postimg.cc/2y8vctZ3/0X-INFORMATION.png"/> </summary> test test test <br> test test test <br> test test test <br>   </details>
       </th>
     </tr>
     <tr>
       <th>
-        <details><summary> <h3>2 helloe</h3> 　　 <img width="100" src="https://i.postimg.cc/SKK4Fkm6/c.png"/> </summary> test test test <br> test test test <br> test test test <br>   </details>
-      </th>
-    </tr>
-    <tr>
-      <th>
-        <details><summary> <h3>3 helloe</h3> 　　 <img width="100" src="https://i.postimg.cc/xddQDn9y/d.png"/> </summary> test test test <br> test test test <br> test test test <br>    </details>
+        <details><summary> <img width="150" src="https://i.postimg.cc/rsn4v91q/0Y-MASCOTS.png"/> </summary> test test test <br> test test test <br> test test test <br>   </details>
       </th>
     </tr>
   </table>
-<br> <img width=600 height=100 align=left src="https://i.postimg.cc/65Lx8y3V/e.png"/>
+
+<img width=300 src="https://i.postimg.cc/Xq7FHPCp/0B-DIVIDER.png"/>
+        
+  <table>
+    <tr>
+      <th>
+        <details><summary> <img width="150" src="https://i.postimg.cc/d3tdHfy3/0Z-CREDITS.png"/> </summary> test test test <br> test test test <br> test test test <br>    </details>
+      </th>
+    </tr>
+  </table>
+<br> <img width=600 src="https://i.postimg.cc/N0sNTQsw/0-BANNER.png"/>
 </th>
 </tr>
 </table>
